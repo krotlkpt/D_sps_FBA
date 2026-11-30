@@ -272,22 +272,6 @@ phos_rxn.bounds = (-1000, 0)
 threepg_rxns = [phos_rxn]
 
 
-# syn6803.add_reactions(
-#     ethe_rxns + 
-#     [IspS] +
-#     prop_rxns +
-#     [TyrAL] +
-#     phe_rxns +
-#     iso_rxns +
-#     lau_rxns +
-#     pal_rxns +
-#     [limsyn] +
-#     [mcr] +
-#     [mrbbs]
-# )
-
-
-
 met_dict = {
     "Glycogen": ("glycogen_c", []),
     "Glycerol": ("glyc_c", []),
