@@ -321,3 +321,5 @@ met_dict = {
     "3-phosphoglycerate": ("3pg_c", threepg_rxns),
     "H2": ("h2_c", []),
 }
+
+syn6803.repair()
